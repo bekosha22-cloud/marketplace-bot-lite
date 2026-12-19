@@ -1,0 +1,815 @@
+[
+  {
+    "alias": "wos_99",
+    "enabled": false,
+    "game": "Whiteout Survival",
+    "name": "99 Frost Stars",
+    "required_fields": [
+      "player_id"
+    ],
+    "manual_cost_usd": 1.13,
+    "target_funpay_net_rub": 86.0,
+    "funpay_lot": {
+      "node_id": 4568,
+      "amount": 8,
+      "extra_fields": {
+        "fields[quantity]": "99 звёзд",
+        "fields[method]": "Пополнение по ID"
+      },
+      "summary_ru": "Whiteout Survival 99 Frost Stars (Морозные звёзды) | По ID • Быстро",
+      "summary_en": "Whiteout Survival 99 Frost Stars | Direct Top-Up by ID",
+      "desc_ru": "Быстрое официальное пополнение Whiteout Survival — 99 Frost Stars (99 морозных звёзд) по вашему Player ID (FID).\n\nКак получить:\n1. После оплаты отправьте свой ID игрока (Player ID из профиля игры) в чат заказа.\n2. Мы пополним баланс напрямую по ID без входа в аккаунт за 1–5 минут.\n\nПожалуйста, проверьте правильность ID перед отправкой.",
+      "desc_en": "Fast official Whiteout Survival top-up: 99 Frost Stars directly by your Player ID.\n\nHow it works:\n1. After payment, send your Player ID in the order chat.\n2. Top-up is delivered directly to your account in 1-5 minutes without login required.",
+      "payment_msg_ru": "Спасибо за покупку! Пожалуйста, отправьте ваш Player ID (FID) из игры Whiteout Survival в чат заказа.",
+      "payment_msg_en": "Thank you for your purchase! Please send your Whiteout Survival Player ID in the order chat."
+    },
+    "playerok_lot": {
+      "title": "Whiteout Survival 99 Frost Stars | По ID",
+      "game_query": "Whiteout Survival",
+      "category_query": "Донат",
+      "description": "Пополнение 99 Frost Stars в Whiteout Survival напрямую по вашему Player ID без входа в аккаунт."
+    },
+    "item_id": 167,
+    "category_id": 443,
+    "target_playerok_price_rub": 115.0,
+    "funpay_keywords": [
+      "whiteout survival 99",
+      "wos 99",
+      "99 frost stars",
+      "99 морозных"
+    ]
+  },
+  {
+    "alias": "wos_299",
+    "enabled": false,
+    "game": "Whiteout Survival",
+    "name": "299 Frost Stars",
+    "required_fields": [
+      "player_id"
+    ],
+    "target_funpay_net_rub": 278.0,
+    "funpay_lot": {
+      "node_id": 4568,
+      "summary_ru": "Whiteout Survival 299 Frost Stars (Морозные звёзды) | По ID • Быстро",
+      "summary_en": "Whiteout Survival 299 Frost Stars | Direct Top-Up by ID",
+      "desc_ru": "Быстрое официальное пополнение Whiteout Survival — 299 Frost Stars (299 морозных звёзд) по вашему Player ID (FID).\n\nКак получить:\n1. После оплаты отправьте свой ID игрока (Player ID из профиля игры) в чат заказа.\n2. Мы пополним баланс напрямую по ID без входа в аккаунт за 1–5 минут.\n\nПожалуйста, проверьте правильность ID перед отправкой.",
+      "desc_en": "Fast official Whiteout Survival top-up: 299 Frost Stars directly by your Player ID.\n\nHow it works:\n1. After payment, send your Player ID in the order chat.\n2. Top-up is delivered directly to your account in 1-5 minutes without login required.",
+      "payment_msg_ru": "Спасибо за покупку! Пожалуйста, отправьте ваш Player ID (FID) из игры Whiteout Survival в чат заказа.",
+      "payment_msg_en": "Thank you for your purchase! Please send your Whiteout Survival Player ID in the order chat."
+    },
+    "playerok_lot": {
+      "title": "Whiteout Survival 299 Frost Stars | По ID",
+      "game_query": "Whiteout Survival",
+      "category_query": "Донат",
+      "description": "Пополнение 299 Frost Stars в Whiteout Survival напрямую по вашему Player ID без входа в аккаунт."
+    },
+    "item_id": 168,
+    "category_id": 443,
+    "target_playerok_price_rub": 348.0,
+    "funpay_keywords": [
+      "whiteout survival 299",
+      "wos 299",
+      "299 frost stars",
+      "299 морозных"
+    ]
+  },
+  {
+    "alias": "wos_499",
+    "enabled": false,
+    "game": "Whiteout Survival",
+    "name": "499 Frost Stars",
+    "required_fields": [
+      "player_id"
+    ],
+    "target_funpay_net_rub": 460.0,
+    "funpay_lot": {
+      "node_id": 4568,
+      "summary_ru": "Whiteout Survival 499 Frost Stars (Морозные звёзды) | По ID • Быстро",
+      "summary_en": "Whiteout Survival 499 Frost Stars | Direct Top-Up by ID",
+      "desc_ru": "Быстрое официальное пополнение Whiteout Survival — 499 Frost Stars (499 морозных звёзд) по вашему Player ID (FID).\n\nКак получить:\n1. После оплаты отправьте свой ID игрока (Player ID из профиля игры) в чат заказа.\n2. Мы пополним баланс напрямую по ID без входа в аккаунт за 1–5 минут.\n\nПожалуйста, проверьте правильность ID перед отправкой.",
+      "desc_en": "Fast official Whiteout Survival top-up: 499 Frost Stars directly by your Player ID.\n\nHow it works:\n1. After payment, send your Player ID in the order chat.\n2. Top-up is delivered directly to your account in 1-5 minutes without login required.",
+      "payment_msg_ru": "Спасибо за покупку! Пожалуйста, отправьте ваш Player ID (FID) из игры Whiteout Survival в чат заказа.",
+      "payment_msg_en": "Thank you for your purchase! Please send your Whiteout Survival Player ID in the order chat."
+    },
+    "playerok_lot": {
+      "title": "Whiteout Survival 499 Frost Stars | По ID",
+      "game_query": "Whiteout Survival",
+      "category_query": "Донат",
+      "description": "Пополнение 499 Frost Stars в Whiteout Survival напрямую по вашему Player ID без входа в аккаунт."
+    },
+    "item_id": 169,
+    "category_id": 443,
+    "target_playerok_price_rub": 575.0,
+    "funpay_keywords": [
+      "whiteout survival 499",
+      "wos 499",
+      "499 frost stars",
+      "499 морозных"
+    ]
+  },
+  {
+    "alias": "blood_51",
+    "enabled": false,
+    "game": "Blood Strike",
+    "name": "51 Gold",
+    "required_fields": [
+      "player_id"
+    ],
+    "manual_cost_usd": 0.42,
+    "target_funpay_net_rub": 30.0,
+    "funpay_lot": {
+      "node_id": 2278,
+      "amount": 15,
+      "extra_fields": {
+        "fields[method]": "Пополнение по ID",
+        "fields[quantity]": "Другое количество",
+        "fields[otherquantity]": "51"
+      },
+      "summary_ru": "Blood Strike 51 Gold | Пополнение по ID • Без входа",
+      "summary_en": "Blood Strike 51 Gold | Direct Top-Up by ID",
+      "desc_ru": "Быстрое официальное пополнение Blood Strike — 51 Gold по вашему User ID.\n\nКак получить:\n1. После оплаты отправьте ваш User ID из профиля Blood Strike в чат заказа.\n2. Зачисление происходит напрямую без передачи пароля за 1–5 минут.\n\nПожалуйста, проверьте User ID перед отправкой.",
+      "desc_en": "Fast official Blood Strike top-up: 51 Gold directly by your User ID.\n\nHow it works:\n1. After payment, send your Blood Strike User ID in the order chat.\n2. Delivered directly in 1-5 minutes without account login.",
+      "payment_msg_ru": "Спасибо за покупку! Пожалуйста, отправьте ваш User ID из Blood Strike в чат заказа.",
+      "payment_msg_en": "Thank you for your purchase! Please send your Blood Strike User ID in the order chat."
+    },
+    "playerok_lot": {
+      "title": "Blood Strike 51 Gold | По ID",
+      "game_query": "Blood Strike",
+      "category_query": "Золото",
+      "description": "Пополнение 51 Gold в Blood Strike напрямую по вашему User ID без входа в аккаунт."
+    },
+    "item_id": 1638,
+    "category_id": 491,
+    "target_playerok_price_rub": 42.0,
+    "funpay_keywords": [
+      "blood strike 51",
+      "51 gold blood",
+      "51 золота blood"
+    ]
+  },
+  {
+    "alias": "blood_105",
+    "enabled": false,
+    "game": "Blood Strike",
+    "name": "100 + 5 Gold",
+    "required_fields": [
+      "player_id"
+    ],
+    "manual_cost_usd": 0.82,
+    "target_funpay_net_rub": 58.0,
+    "funpay_lot": {
+      "node_id": 2278,
+      "amount": 10,
+      "extra_fields": {
+        "fields[method]": "Пополнение по ID",
+        "fields[quantity]": "105"
+      },
+      "summary_ru": "Blood Strike 100 + 5 Gold | Пополнение по ID • Без входа",
+      "summary_en": "Blood Strike 100 + 5 Gold | Direct Top-Up by ID",
+      "desc_ru": "Быстрое официальное пополнение Blood Strike — 100 + 5 Gold по вашему User ID.\n\nКак получить:\n1. После оплаты отправьте ваш User ID из профиля Blood Strike в чат заказа.\n2. Зачисление происходит напрямую без передачи пароля за 1–5 минут.\n\nПожалуйста, проверьте User ID перед отправкой.",
+      "desc_en": "Fast official Blood Strike top-up: 100 + 5 Gold directly by your User ID.\n\nHow it works:\n1. After payment, send your Blood Strike User ID in the order chat.\n2. Delivered directly in 1-5 minutes without account login.",
+      "payment_msg_ru": "Спасибо за покупку! Пожалуйста, отправьте ваш User ID из Blood Strike в чат заказа.",
+      "payment_msg_en": "Thank you for your purchase! Please send your Blood Strike User ID in the order chat."
+    },
+    "playerok_lot": {
+      "title": "Blood Strike 100 + 5 Gold | По ID",
+      "game_query": "Blood Strike",
+      "category_query": "Золото",
+      "description": "Пополнение 100 + 5 Gold в Blood Strike напрямую по вашему User ID без входа в аккаунт."
+    },
+    "item_id": 1639,
+    "category_id": 491,
+    "target_playerok_price_rub": 79.0,
+    "funpay_keywords": [
+      "blood strike 105",
+      "blood strike 100",
+      "100 + 5 gold"
+    ]
+  },
+  {
+    "alias": "blood_320",
+    "enabled": false,
+    "game": "Blood Strike",
+    "name": "300 + 20 Gold",
+    "required_fields": [
+      "player_id"
+    ],
+    "target_funpay_net_rub": 188.0,
+    "funpay_lot": {
+      "node_id": 2278,
+      "summary_ru": "Blood Strike 300 + 20 Gold | Пополнение по ID • Без входа",
+      "summary_en": "Blood Strike 300 + 20 Gold | Direct Top-Up by ID",
+      "desc_ru": "Быстрое официальное пополнение Blood Strike — 300 + 20 Gold по вашему User ID.\n\nКак получить:\n1. После оплаты отправьте ваш User ID из профиля Blood Strike в чат заказа.\n2. Зачисление происходит напрямую без передачи пароля за 1–5 минут.\n\nПожалуйста, проверьте User ID перед отправкой.",
+      "desc_en": "Fast official Blood Strike top-up: 300 + 20 Gold directly by your User ID.\n\nHow it works:\n1. After payment, send your Blood Strike User ID in the order chat.\n2. Delivered directly in 1-5 minutes without account login.",
+      "payment_msg_ru": "Спасибо за покупку! Пожалуйста, отправьте ваш User ID из Blood Strike в чат заказа.",
+      "payment_msg_en": "Thank you for your purchase! Please send your Blood Strike User ID in the order chat."
+    },
+    "playerok_lot": {
+      "title": "Blood Strike 300 + 20 Gold | По ID",
+      "game_query": "Blood Strike",
+      "category_query": "Золото",
+      "description": "Пополнение 300 + 20 Gold в Blood Strike напрямую по вашему User ID без входа в аккаунт."
+    },
+    "item_id": 1640,
+    "category_id": 491,
+    "target_playerok_price_rub": 235.0,
+    "funpay_keywords": [
+      "blood strike 320",
+      "blood strike 300",
+      "300 + 20 gold"
+    ]
+  },
+  {
+    "alias": "blood_540",
+    "enabled": false,
+    "game": "Blood Strike",
+    "name": "500 + 40 Gold",
+    "required_fields": [
+      "player_id"
+    ],
+    "target_funpay_net_rub": 305.0,
+    "funpay_lot": {
+      "node_id": 2278,
+      "summary_ru": "Blood Strike 500 + 40 Gold | Пополнение по ID • Без входа",
+      "summary_en": "Blood Strike 500 + 40 Gold | Direct Top-Up by ID",
+      "desc_ru": "Быстрое официальное пополнение Blood Strike — 500 + 40 Gold по вашему User ID.\n\nКак получить:\n1. После оплаты отправьте ваш User ID из профиля Blood Strike в чат заказа.\n2. Зачисление происходит напрямую без передачи пароля за 1–5 минут.\n\nПожалуйста, проверьте User ID перед отправкой.",
+      "desc_en": "Fast official Blood Strike top-up: 500 + 40 Gold directly by your User ID.\n\nHow it works:\n1. After payment, send your Blood Strike User ID in the order chat.\n2. Delivered directly in 1-5 minutes without account login.",
+      "payment_msg_ru": "Спасибо за покупку! Пожалуйста, отправьте ваш User ID из Blood Strike в чат заказа.",
+      "payment_msg_en": "Thank you for your purchase! Please send your Blood Strike User ID in the order chat."
+    },
+    "playerok_lot": {
+      "title": "Blood Strike 500 + 40 Gold | По ID",
+      "game_query": "Blood Strike",
+      "category_query": "Золото",
+      "description": "Пополнение 500 + 40 Gold в Blood Strike напрямую по вашему User ID без входа в аккаунт."
+    },
+    "item_id": 1641,
+    "category_id": 491,
+    "target_playerok_price_rub": 381.0,
+    "funpay_keywords": [
+      "blood strike 540",
+      "blood strike 500",
+      "500 + 40 gold"
+    ]
+  },
+  {
+    "alias": "idv_66",
+    "enabled": false,
+    "game": "Identity V",
+    "name": "60 + 6 Echoes",
+    "required_fields": [
+      "player_id",
+      "zone_id"
+    ],
+    "target_funpay_net_rub": 74.0,
+    "funpay_lot": {
+      "node_id": 1723,
+      "summary_ru": "Identity V 60 + 6 Echoes | По ID и серверу • Быстро",
+      "summary_en": "Identity V 60 + 6 Echoes | Direct Top-Up by ID & Server",
+      "desc_ru": "Быстрое официальное пополнение Identity V — 60 + 6 Echoes по вашему User ID и серверу (Asia / NA-EU).\n\nКак получить:\n1. После оплаты отправьте User ID и ваш сервер в чат заказа.\n2. Зачисление приходит напрямую в игру за 1–5 минут.\n\nПожалуйста, проверьте ID и сервер перед отправкой.",
+      "desc_en": "Fast official Identity V top-up: 60 + 6 Echoes by your User ID and Server (Asia / NA-EU).\n\nHow it works:\n1. After payment, send your User ID and Server in the order chat.\n2. Delivered directly to your account in 1-5 minutes.",
+      "payment_msg_ru": "Спасибо за покупку! Пожалуйста, отправьте ваш User ID и сервер (Asia или NA-EU) из Identity V в чат заказа.",
+      "payment_msg_en": "Thank you for your purchase! Please send your Identity V User ID and Server (Asia or NA-EU) in the order chat."
+    },
+    "playerok_lot": {
+      "title": "Identity V 60 + 6 Echoes | По ID",
+      "game_query": "Identity V",
+      "category_query": "Echoes",
+      "description": "Пополнение 60 + 6 Echoes в Identity V по User ID и серверу без входа в аккаунт."
+    },
+    "item_id": 135,
+    "category_id": 441,
+    "target_playerok_price_rub": 92.0,
+    "funpay_keywords": [
+      "identity v 60",
+      "identity v 66",
+      "60 + 6 echoes"
+    ]
+  },
+  {
+    "alias": "idv_203",
+    "enabled": false,
+    "game": "Identity V",
+    "name": "185 + 18 Echoes",
+    "required_fields": [
+      "player_id",
+      "zone_id"
+    ],
+    "target_funpay_net_rub": 220.0,
+    "funpay_lot": {
+      "node_id": 1723,
+      "summary_ru": "Identity V 185 + 18 Echoes | По ID и серверу • Быстро",
+      "summary_en": "Identity V 185 + 18 Echoes | Direct Top-Up by ID & Server",
+      "desc_ru": "Быстрое официальное пополнение Identity V — 185 + 18 Echoes по вашему User ID и серверу (Asia / NA-EU).\n\nКак получить:\n1. После оплаты отправьте User ID и ваш сервер в чат заказа.\n2. Зачисление приходит напрямую в игру за 1–5 минут.\n\nПожалуйста, проверьте ID и сервер перед отправкой.",
+      "desc_en": "Fast official Identity V top-up: 185 + 18 Echoes by your User ID and Server (Asia / NA-EU).\n\nHow it works:\n1. After payment, send your User ID and Server in the order chat.\n2. Delivered directly to your account in 1-5 minutes.",
+      "payment_msg_ru": "Спасибо за покупку! Пожалуйста, отправьте ваш User ID и сервер (Asia или NA-EU) из Identity V в чат заказа.",
+      "payment_msg_en": "Thank you for your purchase! Please send your Identity V User ID and Server (Asia or NA-EU) in the order chat."
+    },
+    "playerok_lot": {
+      "title": "Identity V 185 + 18 Echoes | По ID",
+      "game_query": "Identity V",
+      "category_query": "Echoes",
+      "description": "Пополнение 185 + 18 Echoes в Identity V по User ID и серверу без входа в аккаунт."
+    },
+    "item_id": 136,
+    "category_id": 441,
+    "target_playerok_price_rub": 275.0,
+    "funpay_keywords": [
+      "identity v 185",
+      "identity v 203",
+      "185 + 18 echoes"
+    ]
+  },
+  {
+    "alias": "idv_335",
+    "enabled": false,
+    "game": "Identity V",
+    "name": "305 + 30 Echoes",
+    "required_fields": [
+      "player_id",
+      "zone_id"
+    ],
+    "target_funpay_net_rub": 365.0,
+    "funpay_lot": {
+      "node_id": 1723,
+      "summary_ru": "Identity V 305 + 30 Echoes | По ID и серверу • Быстро",
+      "summary_en": "Identity V 305 + 30 Echoes | Direct Top-Up by ID & Server",
+      "desc_ru": "Быстрое официальное пополнение Identity V — 305 + 30 Echoes по вашему User ID и серверу (Asia / NA-EU).\n\nКак получить:\n1. После оплаты отправьте User ID и ваш сервер в чат заказа.\n2. Зачисление приходит напрямую в игру за 1–5 минут.\n\nПожалуйста, проверьте ID и сервер перед отправкой.",
+      "desc_en": "Fast official Identity V top-up: 305 + 30 Echoes by your User ID and Server (Asia / NA-EU).\n\nHow it works:\n1. After payment, send your User ID and Server in the order chat.\n2. Delivered directly to your account in 1-5 minutes.",
+      "payment_msg_ru": "Спасибо за покупку! Пожалуйста, отправьте ваш User ID и сервер (Asia или NA-EU) из Identity V в чат заказа.",
+      "payment_msg_en": "Thank you for your purchase! Please send your Identity V User ID and Server (Asia or NA-EU) in the order chat."
+    },
+    "playerok_lot": {
+      "title": "Identity V 305 + 30 Echoes | По ID",
+      "game_query": "Identity V",
+      "category_query": "Echoes",
+      "description": "Пополнение 305 + 30 Echoes в Identity V по User ID и серверу без входа в аккаунт."
+    },
+    "item_id": 137,
+    "category_id": 441,
+    "target_playerok_price_rub": 456.0,
+    "funpay_keywords": [
+      "identity v 305",
+      "identity v 335",
+      "305 + 30 echoes"
+    ]
+  },
+  {
+    "alias": "hok_80",
+    "enabled": false,
+    "game": "Honor of Kings",
+    "name": "80 Tokens",
+    "required_fields": [
+      "player_id"
+    ],
+    "target_funpay_net_rub": 60.0,
+    "funpay_lot": {
+      "node_id": 2214,
+      "summary_ru": "Honor of Kings 80 Tokens | Пополнение по UID • Без входа",
+      "summary_en": "Honor of Kings 80 Tokens | Direct Top-Up by UID",
+      "desc_ru": "Быстрое официальное пополнение Honor of Kings — 80 Tokens по вашему UID.\n\nКак получить:\n1. После оплаты отправьте ваш Player UID из игры в чат заказа.\n2. Токены зачисляются напрямую на аккаунт за 1–5 минут.\n\nПожалуйста, проверьте UID перед отправкой.",
+      "desc_en": "Fast official Honor of Kings top-up: 80 Tokens directly by your Player UID.\n\nHow it works:\n1. After payment, send your Player UID in the order chat.\n2. Tokens are delivered directly in 1-5 minutes.",
+      "payment_msg_ru": "Спасибо за покупку! Пожалуйста, отправьте ваш Player UID из Honor of Kings в чат заказа.",
+      "payment_msg_en": "Thank you for your purchase! Please send your Honor of Kings Player UID in the order chat."
+    },
+    "playerok_lot": {
+      "title": "Honor of Kings 80 Tokens | По UID",
+      "game_query": "Honor of Kings",
+      "category_query": "Жетоны",
+      "description": "Пополнение 80 Tokens в Honor of Kings по вашему UID без входа в аккаунт."
+    },
+    "item_id": 199,
+    "category_id": 446,
+    "target_playerok_price_rub": 75.0,
+    "funpay_keywords": [
+      "honor of kings 80",
+      "hok 80",
+      "80 tokens honor"
+    ]
+  },
+  {
+    "alias": "hok_240",
+    "enabled": false,
+    "game": "Honor of Kings",
+    "name": "240 Tokens",
+    "required_fields": [
+      "player_id"
+    ],
+    "target_funpay_net_rub": 202.0,
+    "funpay_lot": {
+      "node_id": 2214,
+      "summary_ru": "Honor of Kings 240 Tokens | Пополнение по UID • Без входа",
+      "summary_en": "Honor of Kings 240 Tokens | Direct Top-Up by UID",
+      "desc_ru": "Быстрое официальное пополнение Honor of Kings — 240 Tokens по вашему UID.\n\nКак получить:\n1. После оплаты отправьте ваш Player UID из игры в чат заказа.\n2. Токены зачисляются напрямую на аккаунт за 1–5 минут.\n\nПожалуйста, проверьте UID перед отправкой.",
+      "desc_en": "Fast official Honor of Kings top-up: 240 Tokens directly by your Player UID.\n\nHow it works:\n1. After payment, send your Player UID in the order chat.\n2. Tokens are delivered directly in 1-5 minutes.",
+      "payment_msg_ru": "Спасибо за покупку! Пожалуйста, отправьте ваш Player UID из Honor of Kings в чат заказа.",
+      "payment_msg_en": "Thank you for your purchase! Please send your Honor of Kings Player UID in the order chat."
+    },
+    "playerok_lot": {
+      "title": "Honor of Kings 240 Tokens | По UID",
+      "game_query": "Honor of Kings",
+      "category_query": "Жетоны",
+      "description": "Пополнение 240 Tokens в Honor of Kings по вашему UID без входа в аккаунт."
+    },
+    "item_id": 200,
+    "category_id": 446,
+    "target_playerok_price_rub": 252.0,
+    "funpay_keywords": [
+      "honor of kings 240",
+      "hok 240",
+      "240 tokens honor"
+    ]
+  },
+  {
+    "alias": "hok_400",
+    "enabled": false,
+    "game": "Honor of Kings",
+    "name": "400 Tokens",
+    "required_fields": [
+      "player_id"
+    ],
+    "target_funpay_net_rub": 338.0,
+    "funpay_lot": {
+      "node_id": 2214,
+      "summary_ru": "Honor of Kings 400 Tokens | Пополнение по UID • Без входа",
+      "summary_en": "Honor of Kings 400 Tokens | Direct Top-Up by UID",
+      "desc_ru": "Быстрое официальное пополнение Honor of Kings — 400 Tokens по вашему UID.\n\nКак получить:\n1. После оплаты отправьте ваш Player UID из игры в чат заказа.\n2. Токены зачисляются напрямую на аккаунт за 1–5 минут.\n\nПожалуйста, проверьте UID перед отправкой.",
+      "desc_en": "Fast official Honor of Kings top-up: 400 Tokens directly by your Player UID.\n\nHow it works:\n1. After payment, send your Player UID in the order chat.\n2. Tokens are delivered directly in 1-5 minutes.",
+      "payment_msg_ru": "Спасибо за покупку! Пожалуйста, отправьте ваш Player UID из Honor of Kings в чат заказа.",
+      "payment_msg_en": "Thank you for your purchase! Please send your Honor of Kings Player UID in the order chat."
+    },
+    "playerok_lot": {
+      "title": "Honor of Kings 400 Tokens | По UID",
+      "game_query": "Honor of Kings",
+      "category_query": "Жетоны",
+      "description": "Пополнение 400 Tokens в Honor of Kings по вашему UID без входа в аккаунт."
+    },
+    "item_id": 201,
+    "category_id": 446,
+    "target_playerok_price_rub": 422.0,
+    "funpay_keywords": [
+      "honor of kings 400",
+      "hok 400",
+      "400 tokens honor"
+    ]
+  },
+  {
+    "alias": "wor_499",
+    "enabled": false,
+    "game": "Watcher of Realms",
+    "name": "499 W-Gold",
+    "required_fields": [
+      "player_id",
+      "zone_id"
+    ],
+    "target_funpay_net_rub": 348.0,
+    "funpay_lot": {
+      "node_id": 1946,
+      "summary_ru": "Watcher of Realms 499 W-Gold | По UID и серверу • Быстро",
+      "summary_en": "Watcher of Realms 499 W-Gold | Direct Top-Up by UID & Server",
+      "desc_ru": "Быстрое официальное пополнение Watcher of Realms — 499 W-Gold по вашему UID и Server ID.\n\nКак получить:\n1. После оплаты отправьте User ID и Server ID (в скобках в профиле) в чат заказа.\n2. W-Gold начисляются напрямую без входа в аккаунт за 1–5 минут.\n\nПожалуйста, проверьте User ID и Server ID перед отправкой.",
+      "desc_en": "Fast official Watcher of Realms top-up: 499 W-Gold by your User ID and Server ID.\n\nHow it works:\n1. After payment, send your User ID and Server ID in the order chat.\n2. Delivered directly in 1-5 minutes without login required.",
+      "payment_msg_ru": "Спасибо за покупку! Пожалуйста, отправьте ваш User ID и Server ID из Watcher of Realms в чат заказа.",
+      "payment_msg_en": "Thank you for your purchase! Please send your Watcher of Realms User ID and Server ID in the order chat."
+    },
+    "playerok_lot": {
+      "title": "Watcher of Realms 499 W-Gold | По ID",
+      "game_query": "Watcher of Realms",
+      "category_query": "W-Gold",
+      "description": "Пополнение 499 W-Gold в Watcher of Realms по UID и Server ID без входа в аккаунт."
+    },
+    "item_id": 64,
+    "category_id": 389,
+    "target_playerok_price_rub": 435.0,
+    "funpay_keywords": [
+      "watcher of realms 499",
+      "499 w-gold"
+    ]
+  },
+  {
+    "alias": "mlbb_ru_55",
+    "enabled": false,
+    "game": "Mobile Legends: Bang Bang",
+    "name": "50 + 5 Diamonds",
+    "required_fields": [
+      "player_id",
+      "zone_id"
+    ],
+    "target_funpay_net_rub": 72.0,
+    "funpay_lot": {
+      "node_id": 1209,
+      "summary_ru": "Mobile Legends 50 + 5 Diamonds (55 алмазов) | По ID и Zone ID",
+      "summary_en": "Mobile Legends 50 + 5 Diamonds | Direct Top-Up by ID & Zone",
+      "desc_ru": "Быстрое пополнение Mobile Legends: Bang Bang — 50 + 5 Diamonds по вашему Player ID и Zone ID.\n\nКак получить:\n1. После оплаты отправьте ID и Zone ID (4–5 цифр в скобках) в чат заказа.\n2. Алмазы приходят напрямую за 1–5 минут.\n\nПожалуйста, проверьте ID и Zone ID перед отправкой.",
+      "desc_en": "Fast Mobile Legends: Bang Bang top-up: 50 + 5 Diamonds by Player ID and Zone ID.\n\nHow it works:\n1. After payment, send your Player ID and Zone ID in the order chat.\n2. Delivered directly in 1-5 minutes.",
+      "payment_msg_ru": "Спасибо за покупку! Пожалуйста, отправьте ваш Player ID и Zone ID из Mobile Legends в чат заказа.",
+      "payment_msg_en": "Thank you for your purchase! Please send your Mobile Legends Player ID and Zone ID in the order chat."
+    },
+    "playerok_lot": {
+      "title": "Mobile Legends 50 + 5 Diamonds | По ID",
+      "game_query": "Mobile Legends",
+      "category_query": "Алмазы",
+      "description": "Пополнение 50 + 5 Diamonds в Mobile Legends по Player ID и Zone ID без входа в аккаунт."
+    },
+    "item_id": 242,
+    "category_id": 474,
+    "target_playerok_price_rub": 90.0,
+    "funpay_keywords": [
+      "mobile legends 55",
+      "mlbb 55",
+      "50 + 5 diamonds",
+      "55 алмазов"
+    ]
+  },
+  {
+    "alias": "mlbb_ru_weekly",
+    "enabled": false,
+    "game": "Mobile Legends: Bang Bang",
+    "name": "Weekly Diamond Pass",
+    "required_fields": [
+      "player_id",
+      "zone_id"
+    ],
+    "target_funpay_net_rub": 155.0,
+    "funpay_lot": {
+      "node_id": 1209,
+      "summary_ru": "Mobile Legends Weekly Diamond Pass (Алмазный пропуск) | По ID и Zone ID",
+      "summary_en": "Mobile Legends Weekly Diamond Pass | Direct Top-Up by ID & Zone",
+      "desc_ru": "Быстрое оформление Weekly Diamond Pass для Mobile Legends: Bang Bang по вашему Player ID и Zone ID.\n\nКак получить:\n1. После оплаты отправьте ID и Zone ID (4–5 цифр в скобках) в чат заказа.\n2. Пропуск активируется напрямую без входа в аккаунт за 1–5 минут.\n\nПожалуйста, проверьте ID и Zone ID перед отправкой.",
+      "desc_en": "Fast Mobile Legends: Bang Bang Weekly Diamond Pass activation by Player ID and Zone ID.\n\nHow it works:\n1. After payment, send your Player ID and Zone ID in the order chat.\n2. Delivered directly in 1-5 minutes.",
+      "payment_msg_ru": "Спасибо за покупку! Пожалуйста, отправьте ваш Player ID и Zone ID из Mobile Legends в чат заказа.",
+      "payment_msg_en": "Thank you for your purchase! Please send your Mobile Legends Player ID and Zone ID in the order chat."
+    },
+    "playerok_lot": {
+      "title": "Mobile Legends Weekly Diamond Pass | По ID",
+      "game_query": "Mobile Legends",
+      "category_query": "Алмазы",
+      "description": "Оформление Weekly Diamond Pass в Mobile Legends по Player ID и Zone ID без входа в аккаунт."
+    },
+    "item_id": 254,
+    "category_id": 474,
+    "target_playerok_price_rub": 194.0,
+    "funpay_keywords": [
+      "weekly diamond pass",
+      "mlbb weekly",
+      "недельный пропуск mobile legends"
+    ]
+  },
+  {
+    "alias": "wuwa_lunite_sub",
+    "enabled": false,
+    "game": "Wuthering Waves",
+    "name": "Lunite Subscription (30 дней)",
+    "category_id": 385,
+    "item_id": 86,
+    "required_fields": [
+      "player_id",
+      "zone_id"
+    ],
+    "target_funpay_net_rub": 365.0,
+    "target_playerok_price_rub": 456.0,
+    "funpay_lot": {
+      "node_id": 2394,
+      "summary_ru": "Wuthering Waves Lunite Subscription (Подписка 30 дней) | По ID и серверу",
+      "summary_en": "Wuthering Waves Lunite Subscription (30 Days) | By ID & Server",
+      "desc_ru": "Быстрое официальное оформление Lunite Subscription (подписка на 30 дней) в Wuthering Waves по вашему UID и серверу.\n\nКак получить:\n1. После оплаты отправьте User ID и ваш сервер (Europe / Asia / America) в чат заказа.\n2. Подписка оформляется напрямую без входа в аккаунт за 1–5 минут.\n\nПожалуйста, проверьте UID и сервер перед отправкой.",
+      "desc_en": "Fast official Wuthering Waves Lunite Subscription (30 days) by your User ID and Server.\n\nHow it works:\n1. After payment, send your User ID and Server (Europe / Asia / America) in the order chat.\n2. Delivered directly in 1-5 minutes without login required.",
+      "payment_msg_ru": "Спасибо за покупку! Пожалуйста, отправьте ваш User ID и сервер (Europe / Asia / America) из Wuthering Waves в чат заказа.",
+      "payment_msg_en": "Thank you for your purchase! Please send your Wuthering Waves User ID and Server in the order chat."
+    },
+    "playerok_lot": {
+      "title": "Wuthering Waves Lunite Subscription | По ID",
+      "game_query": "Wuthering Waves",
+      "category_query": "Lunite",
+      "description": "Оформление Lunite Subscription в Wuthering Waves по User ID и серверу без входа в аккаунт."
+    },
+    "funpay_keywords": [
+      "lunite subscription",
+      "wuwa subscription",
+      "подписка lunite",
+      "лунит подписка"
+    ]
+  },
+  {
+    "alias": "soc_100",
+    "enabled": false,
+    "game": "Sea of Conquest: Pirate War",
+    "name": "100 Изумрудов",
+    "item_id": 0,
+    "category_id": 0,
+    "required_fields": [
+      "player_id"
+    ],
+    "manual_cost_usd": 1.1,
+    "target_funpay_net_rub": 96.0,
+    "funpay_lot": {
+      "node_id": 2273,
+      "amount": 8,
+      "extra_fields": {
+        "fields[quantity]": "100"
+      },
+      "summary_ru": "Sea of Conquest 100 Изумрудов | По ID • Без входа • Быстро",
+      "summary_en": "Sea of Conquest 100 Emeralds | Direct Top-Up by ID",
+      "desc_ru": "Официальное пополнение Sea of Conquest: Pirate War — 100 Изумрудов напрямую по вашему Player ID (без входа в аккаунт).\n\nКак получить:\n1. После оплаты отправьте свой Player ID из профиля игры в чат заказа.\n2. Пополнение выполняется напрямую по ID без передачи логина и пароля за 1–10 минут.\n\nПожалуйста, проверьте правильность Player ID перед отправкой.",
+      "desc_en": "Official Sea of Conquest: Pirate War top-up — 100 Emeralds delivered directly by your Player ID (no account login required).\n\nHow it works:\n1. After payment, send your Player ID from the game profile in the order chat.\n2. Top-up is delivered directly in 1-10 minutes without login required.\n\nPlease double-check your Player ID before sending.",
+      "payment_msg_ru": "Спасибо за покупку! Пожалуйста, отправьте ваш Player ID из игры Sea of Conquest в чат заказа.",
+      "payment_msg_en": "Thank you for your purchase! Please send your Sea of Conquest Player ID in the order chat."
+    },
+    "funpay_keywords": [
+      "sea of conquest 100",
+      "100 изумрудов",
+      "100 emeralds",
+      "soc 100"
+    ]
+  },
+  {
+    "alias": "tarisland_asia_weekly",
+    "enabled": false,
+    "game": "Tarisland",
+    "name": "Недельный билет [Asia]",
+    "item_id": 0,
+    "category_id": 0,
+    "required_fields": [
+      "player_id"
+    ],
+    "manual_cost_usd": 1.19,
+    "target_funpay_net_rub": 120.0,
+    "funpay_lot": {
+      "node_id": 2499,
+      "amount": 8,
+      "extra_fields": {
+        "fields[type]": "Билет",
+        "fields[method]": "Пополнение по ID"
+      },
+      "summary_ru": "Tarisland Недельный билет (7 дней) [Только Asia] | По ID • Без входа",
+      "summary_en": "Tarisland Weekly Ticket (7 Days) [Asia Only] | Direct Top-Up by ID",
+      "desc_ru": "ВАЖНО: пополнение работает ТОЛЬКО для сервера Asia (Азия).\n\nОфициальное оформление Недельного билета (Weekly Ticket, 7 дней) в Tarisland напрямую по вашему Player ID без входа в аккаунт.\n\nКак получить:\n1. Убедитесь, что ваш персонаж находится на сервере Asia.\n2. После оплаты отправьте ваш Player ID в чат заказа.\n3. Оформление выполняется за 1–10 минут без доступа к аккаунту.",
+      "desc_en": "IMPORTANT: Works ONLY for the Asia server.\n\nOfficial Tarisland Weekly Ticket (7 Days) delivered directly by your Player ID without account login.\n\nHow it works:\n1. Make sure your character is on the Asia server.\n2. After payment, send your Player ID in the order chat.\n3. Delivered in 1-10 minutes with no account login required.",
+      "payment_msg_ru": "Спасибо за покупку! Пожалуйста, отправьте ваш Player ID из Tarisland (только сервер Asia) в чат заказа.",
+      "payment_msg_en": "Thank you for your purchase! Please send your Tarisland Player ID (Asia server only) in the order chat."
+    },
+    "funpay_keywords": [
+      "tarisland недельный",
+      "недельный билет",
+      "tarisland weekly",
+      "weekly ticket"
+    ]
+  },
+  {
+    "alias": "tarisland_asia_monthly",
+    "enabled": false,
+    "game": "Tarisland",
+    "name": "Месячный билет [Asia]",
+    "item_id": 0,
+    "category_id": 0,
+    "required_fields": [
+      "player_id"
+    ],
+    "manual_cost_usd": 3.32,
+    "target_funpay_net_rub": 335.0,
+    "funpay_lot": {
+      "node_id": 2499,
+      "amount": 3,
+      "extra_fields": {
+        "fields[type]": "Билет",
+        "fields[method]": "Пополнение по ID"
+      },
+      "summary_ru": "Tarisland Месячный билет (30 дней) [Только Asia] | По ID • Без входа",
+      "summary_en": "Tarisland Monthly Ticket (30 Days) [Asia Only] | Direct Top-Up by ID",
+      "desc_ru": "ВАЖНО: пополнение работает ТОЛЬКО для сервера Asia (Азия).\n\nОфициальное оформление Месячного билета (Monthly Ticket, 30 дней) в Tarisland напрямую по вашему Player ID без входа в аккаунт.\n\nКак получить:\n1. Убедитесь, что ваш персонаж находится на сервере Asia.\n2. После оплаты отправьте ваш Player ID в чат заказа.\n3. Оформление выполняется за 1–10 минут без доступа к аккаунту.",
+      "desc_en": "IMPORTANT: Works ONLY for the Asia server.\n\nOfficial Tarisland Monthly Ticket (30 Days) delivered directly by your Player ID without account login.\n\nHow it works:\n1. Make sure your character is on the Asia server.\n2. After payment, send your Player ID in the order chat.\n3. Delivered in 1-10 minutes with no account login required.",
+      "payment_msg_ru": "Спасибо за покупку! Пожалуйста, отправьте ваш Player ID из Tarisland (только сервер Asia) в чат заказа.",
+      "payment_msg_en": "Thank you for your purchase! Please send your Tarisland Player ID (Asia server only) in the order chat."
+    },
+    "funpay_keywords": [
+      "tarisland месячный",
+      "месячный билет",
+      "tarisland monthly",
+      "monthly ticket"
+    ]
+  },
+  {
+    "alias": "pubg_60",
+    "enabled": false,
+    "game": "PUBG Mobile",
+    "name": "60 UC",
+    "item_id": 0,
+    "category_id": 0,
+    "required_fields": [
+      "player_id"
+    ],
+    "manual_cost_usd": 0.98,
+    "target_funpay_net_rub": 71.0,
+    "funpay_lot": {
+      "node_id": 1013,
+      "amount": 10,
+      "extra_fields": {
+        "fields[quantity2]": "60 UC",
+        "fields[method]": "Пополнение по ID"
+      },
+      "summary_ru": "PUBG Mobile 60 UC | По ID • Без входа • Быстро",
+      "summary_en": "PUBG Mobile 60 UC | Direct Top-Up by ID",
+      "desc_ru": "Быстрое официальное пополнение PUBG Mobile — 60 UC напрямую по вашему Player ID (без входа в аккаунт).\n\nКак получить:\n1. После оплаты отправьте ваш Player ID (UID из профиля игры) в чат заказа.\n2. Зачисление происходит напрямую за 1–5 минут.\n\nПожалуйста, проверьте правильность Player ID перед отправкой.",
+      "desc_en": "Fast official PUBG Mobile top-up: 60 UC directly by your Player ID without account login.\n\nHow it works:\n1. After payment, send your PUBG Mobile Player ID in the order chat.\n2. Delivered directly in 1-5 minutes.\n\nPlease double-check your Player ID before sending.",
+      "payment_msg_ru": "Спасибо за покупку! Пожалуйста, отправьте ваш Player ID (UID) из PUBG Mobile в чат заказа.",
+      "payment_msg_en": "Thank you for your purchase! Please send your PUBG Mobile Player ID (UID) in the order chat."
+    },
+    "funpay_keywords": [
+      "60 uc, пополнение по id",
+      "pubg mobile 60 uc",
+      "60 uc",
+      "60 юс"
+    ]
+  },
+  {
+    "alias": "pubg_10",
+    "enabled": false,
+    "game": "PUBG Mobile",
+    "name": "10 UC",
+    "item_id": 0,
+    "category_id": 0,
+    "required_fields": [
+      "player_id"
+    ],
+    "manual_cost_usd": 0.2,
+    "target_funpay_net_rub": 18.0,
+    "funpay_lot": {
+      "node_id": 1013,
+      "amount": 15,
+      "extra_fields": {
+        "fields[quantity2]": "Другое количество",
+        "fields[quantity3]": "10",
+        "fields[method]": "Пополнение по ID"
+      },
+      "summary_ru": "PUBG Mobile 10 UC | По ID • Без входа • Быстро",
+      "summary_en": "PUBG Mobile 10 UC | Direct Top-Up by ID",
+      "desc_ru": "Быстрое официальное пополнение PUBG Mobile — 10 UC напрямую по вашему Player ID (без входа в аккаунт).\n\nКак получить:\n1. После оплаты отправьте ваш Player ID (UID из профиля игры) в чат заказа.\n2. Зачисление происходит напрямую за 1–5 минут.\n\nПожалуйста, проверьте правильность Player ID перед отправкой.",
+      "desc_en": "Fast official PUBG Mobile top-up: 10 UC directly by your Player ID without account login.\n\nHow it works:\n1. After payment, send your PUBG Mobile Player ID in the order chat.\n2. Delivered directly in 1-5 minutes.\n\nPlease double-check your Player ID before sending.",
+      "payment_msg_ru": "Спасибо за покупку! Пожалуйста, отправьте ваш Player ID (UID) из PUBG Mobile в чат заказа.",
+      "payment_msg_en": "Thank you for your purchase! Please send your PUBG Mobile Player ID (UID) in the order chat."
+    },
+    "funpay_keywords": [
+      "другое количество, 10 uc, пополнение по id",
+      "10 uc, пополнение по id",
+      "pubg mobile 10 uc",
+      "10 uc",
+      "10 юс"
+    ]
+  },
+  {
+    "alias": "gemini_3m",
+    "enabled": false,
+    "provider": "gemini_3m",
+    "game": "Google Gemini",
+    "name": "Gemini Pro 3 месяца (Google AI Pro)",
+    "item_id": 0,
+    "category_id": 0,
+    "required_fields": [
+      "email",
+      "password",
+      "verification_method"
+    ],
+    "manual_cost_usd": 2.33,
+    "target_funpay_net_rub": 399.0,
+    "target_playerok_price_rub": 449.0,
+    "funpay_lot": {
+      "node_id": 4801,
+      "amount": 5,
+      "auto_delivery": false,
+      "extra_fields": {
+        "fields[type]": "Pro",
+        "fields[time]": "3 месяца",
+        "fields[type2]": "Прочее",
+        "fields[method]": "С заходом на аккаунт"
+      },
+      "summary_ru": "Gemini Pro 3 месяца (Google AI Pro) | На ваш аккаунт • Быстро",
+      "summary_en": "Gemini Pro 3 Months (Google AI Pro) | On Your Account • Fast",
+      "desc_ru": "Официальная активация подписки Google AI Pro (Gemini Pro) на 3 месяца на ваш личный Gmail-аккаунт.\n\nОБЯЗАТЕЛЬНЫЕ ТРЕБОВАНИЯ К АККАУНТУ (проверьте ДО оплаты):\n• Личный несвежий Gmail-аккаунт (не новорег)\n• На аккаунте НЕТ активной и НЕ БЫЛО ранее подписки Google One / Google AI Pro / Ultra\n• На аккаунте НЕТ родительского контроля (Family Link) и семейной группы Google\n• На аккаунте НЕТ открытого платёжного профиля Google (если был — закройте заранее)\n• Включена 2FA: нужен ключ Authenticator (Base32) ИЛИ два разных неиспользованных 8-значных резервных кода\n\nКАК ПРОХОДИТ ВЫДАЧА:\n1. После оплаты бот в чате запросит Gmail, пароль и 2FA/резервные коды, затем попросит подтвердить точность данных.\n2. После вашего подтверждения заказ запускается автоматически в порядке очереди.\n\nВАЖНЫЕ УСЛОВИЯ И ОТВЕТСТВЕННОСТЬ:\n• Оплачивая заказ, вы подтверждаете, что внимательно проверили аккаунт на все требования выше и передаёте верные данные.\n• После вашего подтверждения данных в чате и успешной активации подписки на указанный аккаунт услуга считается полностью выполненной — возврат средств не производится.\n• Если вы указали неверный пароль, использованные коды 2FA или аккаунт не соответствует требованиям (Family Link, активная/бывшая подписка, открытый платёжный профиль), ответственность за ошибку лежит на покупателе — вместо возврата предоставляется повторная активация после исправления данных или на другой подходящий аккаунт.\n• ПОСЛЕ АКТИВАЦИИ КАТЕГОРИЧЕСКИ НЕ ЗАКРЫВАЙТЕ платёжный профиль Google — при самостоятельном закрытии профиля или смене настроек оплаты Google отменяет подписку, и это не является гарантийным случаем.",
+      "desc_en": "Google AI Pro (Gemini Pro) 3-month subscription activation on your personal Gmail account.\n\nMANDATORY REQUIREMENTS (check BEFORE payment):\n• Aged personal Gmail account (not newly created)\n• No active or previous Google One / Google AI Pro / Ultra subscription\n• No Family Link / Google Family group and no existing Google payment profile\n• 2FA enabled (Authenticator Base32 key OR two unused 8-digit backup codes)\n\nTERMS & LIABILITY:\n• By paying and confirming your credentials in chat, you confirm your account meets all requirements above.\n• Once activated on the provided account, the digital service is fully delivered and non-refundable.\n• Buyer errors (wrong password, used 2FA codes, ineligible account) are not grounds for a refund; a retry is provided once valid credentials or an eligible account are supplied.\n• Do NOT close your Google payment profile after activation — doing so causes Google to cancel the subscription and voids warranty.",
+      "payment_msg_ru": "Спасибо за покупку! Бот уже отправил форму для данных в чат заказа — внимательно проверьте Gmail, пароль и 2FA/резервные коды перед подтверждением.",
+      "payment_msg_en": "Thanks for your purchase! Please double-check your Gmail, password, and 2FA / backup codes before confirming in the order chat."
+    },
+    "playerok_lot": {
+      "title": "Gemini Pro 3 месяца + 5 ТБ | Veo 3 • На ваш аккаунт • Быстро",
+      "game_query": "Gemini (Nano Banana)",
+      "category_query": "Подписки",
+      "category_id": "1f0f6e3a-e632-6e70-c465-ad7ff0278949",
+      "obtainingTypeId": "1f0f6f1d-c402-6d30-8f08-d495a6532509",
+      "attributes": {
+        "subscription-period": 3,
+        "subscription": "pro"
+      },
+      "image_path": "assets/covers/gemini_3m.jpg",
+      "comment": "После оплаты бот сразу запросит в чате Gmail, пароль и ключ 2FA или два 8-значных резервных кода.",
+      "description": "Быстрая активация подписки Google AI Pro (Gemini Pro) на 3 месяца на ваш личный аккаунт Google.\n\nОБЯЗАТЕЛЬНЫЕ ТРЕБОВАНИЯ (проверьте ДО оплаты):\n• Старый личный Gmail-аккаунт (не новорег)\n• Без активной и прошлой подписки Google One / Google AI Pro / Ultra\n• Без семейной группы Google (Family Link) и открытого платёжного профиля\n• Включена 2FA: ключ Authenticator (Base32) ИЛИ два разных неиспользованных 8-значных резервных кода\n\nВАЖНЫЕ УСЛОВИЯ:\n• Оплачивая заказ и подтверждая данные в чате, вы подтверждаете соответствие аккаунта всем требованиям.\n• После успешной активации подписки на указанный аккаунт услуга считается полностью выполненной — возврат средств не производится.\n• За ошибки в переданных данных (неверный пароль, использованные коды, неподходящий аккаунт) ответственность несёт покупатель — доступна повторная попытка после исправления данных или на другой подходящий аккаунт.\n• Важно: после успешного обновления Gemini Pro НЕ закрывайте платёжный профиль Google, иначе Google сам отменит подписку (не гарантийный случай)!"
+    },
+    "funpay_keywords": [
+      "gemini pro 3",
+      "gemini 3 месяца",
+      "gemini 3m",
+      "google ai pro",
+      "cdk gemini",
+      "gemini pro"
+    ]
+  }
+]

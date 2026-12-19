@@ -1,0 +1,13 @@
+.env
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.lock
+afk_products.json
+backups/
+reports/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

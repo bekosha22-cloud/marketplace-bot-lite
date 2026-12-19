@@ -1,0 +1,14 @@
+[
+  {
+    "alias": "demo_digital_pack",
+    "enabled": true,
+    "mode": "shared",
+    "name": "Demo Digital Pack (Example)",
+    "keywords": [
+      "demo pack"
+    ],
+    "payload_text": "Example auto-delivery message. Replace with your own content.",
+    "cost_rub": 0.0,
+    "target_playerok_price_rub": 90
+  }
+]

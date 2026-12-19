@@ -1,0 +1,6 @@
+aiogram>=3.10.0,<4.0.0
+aioFunPayAPI>=1.1.3,<2.0.0
+aiohttp-socks>=0.10.0,<1.0.0
+playerokapi>=0.2.0,<1.0.0
+google-genai>=2.24.0,<3.0.0
+beautifulsoup4>=4.12.0,<5.0.0
